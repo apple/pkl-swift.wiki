@@ -18,9 +18,9 @@
    ```
 1. Wait for CI job to finish
 1. If a new minor version, create a release branch
-  1. `git checkout -b release/x.x`
-  1. push to origin
+    1. `git checkout -b release/x.x`
+    1. push to origin
 1. Otherwise, merge changes into release branch
-  1. `git checkout release/x.x`
-  1. `git merge --ff-only main`
-  1. push to origin
+    1. `git checkout release/x.x`
+    1. `git merge --ff-only main`
+    1. push to origin
