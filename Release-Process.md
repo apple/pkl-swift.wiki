@@ -6,6 +6,13 @@
 1. Submit PR and merge approved PR into the main branch
 
 ## Release
+1. If a new minor version, create a release branch
+    1. `git checkout -b release/x.x`
+    1. push to origin
+1. Otherwise, merge changes into release branch
+    1. `git checkout release/x.x`
+    1. `git merge --ff-only main`
+    1. push to origin
 1. Commit and create a tag. Make sure the tag does not have a "v" prefix.
    ```
    git tag -a x.y.z -m "Release version x.y.z"
@@ -17,10 +24,3 @@
    git push upstream x.y.z
    ```
 1. Wait for CI job to finish
-1. If a new minor version, create a release branch
-    1. `git checkout -b release/x.x`
-    1. push to origin
-1. Otherwise, merge changes into release branch
-    1. `git checkout release/x.x`
-    1. `git merge --ff-only main`
-    1. push to origin
