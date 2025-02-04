@@ -21,6 +21,6 @@
 
    These instructions assume that the apple/pkl-swift remote is called "upstream". 
    ```
-   git push upstream x.y.z
+   git push upstream refs/tags/x.y.z
    ```
 1. Wait for CI job to finish
