@@ -25,3 +25,4 @@
    git push upstream refs/tags/x.y.z
    ```
 1. Wait for CI job to finish
+1. If patch release, create a PR to cherry-pick changes into main branch (to port changelog)
