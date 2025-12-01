@@ -4,7 +4,8 @@
 1. Change version in `docs/modules/ROOT/partials/component-attributes.adoc`
 1. Change version in `VERSION.txt`
 1. Commit message: "Prepare x.y.z release"
-1. Submit PR and merge approved PR into the main branch
+1. If new minor release: Submit PR and merge approved PR into the main branch
+1. If new patch release: Submit PR and merge approved PR into the release branch
 
 ## Release
 1. If a new minor version, create a release branch
